@@ -1,0 +1,103 @@
+package data
+
+import "flaneur-ai-wanderlust/models"
+
+// SampleItineraries contains the Denver day trip itineraries.
+var SampleItineraries = []models.Itinerary{
+	{
+		ID:          "1",
+		Title:       "Rocky Mountain Adventure",
+		Destination: "Denver & Mountains",
+		Duration:    "Full Day",
+		Highlights: []string{
+			"Red Rocks Amphitheatre sunrise hike",
+			"Golden downtown historic tour",
+			"Coors Brewery experience",
+			"Lookout Mountain scenic drive",
+			"Buffalo Bill Museum visit",
+		},
+		ImageURL: "/assets/paris-itinerary.jpg",
+		Rating:   4.9,
+		Price:    "$85",
+	},
+	{
+		ID:          "2",
+		Title:       "Denver Art & Culture",
+		Destination: "Downtown Denver",
+		Duration:    "Half Day",
+		Highlights: []string{
+			"Denver Art Museum guided tour",
+			"RiNo street art walking tour",
+			"Local craft brewery tastings",
+			"Union Station architecture tour",
+			"16th Street Mall exploration",
+		},
+		ImageURL: "/assets/tokyo-itinerary.jpg",
+		Rating:   4.8,
+		Price:    "$65",
+	},
+	{
+		ID:          "3",
+		Title:       "Garden of the Gods",
+		Destination: "Colorado Springs",
+		Duration:    "Full Day",
+		Highlights: []string{
+			"Garden of the Gods hiking trails",
+			"Pikes Peak scenic railway",
+			"Manitou Springs mineral waters",
+			"Cave of the Winds underground tour",
+			"Historic Broadmoor hotel visit",
+		},
+		ImageURL: "/assets/santorini-itinerary.jpg",
+		Rating:   4.7,
+		Price:    "$120",
+	},
+	{
+		ID:          "4",
+		Title:       "Boulder & Flatirons",
+		Destination: "Boulder County",
+		Duration:    "Full Day",
+		Highlights: []string{
+			"Flatirons hiking adventure",
+			"Pearl Street Mall shopping",
+			"Boulder Creek path cycling",
+			"Local farm-to-table lunch",
+			"Chautauqua Park exploration",
+		},
+		ImageURL: "/assets/bali-itinerary.jpg",
+		Rating:   4.6,
+		Price:    "$95",
+	},
+	{
+		ID:          "5",
+		Title:       "Historic Mining Towns",
+		Destination: "Georgetown & Idaho Springs",
+		Duration:    "Full Day",
+		Highlights: []string{
+			"Georgetown Loop Railroad ride",
+			"Victorian architecture tour",
+			"Idaho Springs hot springs",
+			"Historic mining museum",
+			"Mountain scenic photography",
+		},
+		ImageURL: "/assets/paris-itinerary.jpg",
+		Rating:   4.5,
+		Price:    "$110",
+	},
+	{
+		ID:          "6",
+		Title:       "Denver Food Scene",
+		Destination: "Various Neighborhoods",
+		Duration:    "Half Day",
+		Highlights: []string{
+			"Capitol Hill food truck tour",
+			"LoHi rooftop dining experience",
+			"Five Points jazz history walk",
+			"Local green chile tastings",
+			"Craft distillery visits",
+		},
+		ImageURL: "/assets/tokyo-itinerary.jpg",
+		Rating:   4.8,
+		Price:    "$75",
+	},
+}
