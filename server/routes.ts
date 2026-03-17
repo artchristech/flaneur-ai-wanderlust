@@ -1,13 +1,15 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
+import rhizomeRoutes from "./rhizome/routes";
+import { rhizome } from "./rhizome/orchestrator";
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // put application routes here
-  // prefix all routes with /api
+  // Mount the Rhizome Protocol API
+  app.use("/api/rhizome", rhizomeRoutes);
 
-  // use storage to perform CRUD operations on the storage interface
-  // e.g. storage.insertUser(user) or storage.getUserByUsername(username)
+  // Auto-boot the Rhizome network on server start
+  rhizome.boot();
 
   const httpServer = createServer(app);
 
